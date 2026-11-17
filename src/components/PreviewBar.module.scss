@@ -16,6 +16,8 @@
     padding: 0.6rem 0.75rem 0.6rem 1.25rem;
     z-index: 1000;
     white-space: nowrap;
+    max-width: calc(100vw - 2rem);
+    box-sizing: border-box;
 }
 
 .label {
