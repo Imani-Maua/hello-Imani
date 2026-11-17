@@ -2,6 +2,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 :root {
@@ -18,6 +19,7 @@ html {
 body {
   margin: 0;
   min-width: 320px;
+  overflow-x: hidden;
   min-height: 100vh;
   background: linear-gradient(to bottom, #0478a8 0%, #FCFFFF 100%);
   min-height: 100vh;
