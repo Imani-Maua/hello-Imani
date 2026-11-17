@@ -3,15 +3,27 @@
 .section {
     padding: 1.5rem 2em 5rem;
     background: transparent;
+
+    @media (max-width: 768px) {
+        padding: 1.5rem 1.25rem 3rem;
+    }
 }
 
 .wrapper {
     display: flex;
     align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+        gap: 1.25rem;
+    }
 }
 
 .eduInfo {
     flex-shrink: 0;
+    min-width: 0;
 }
 
 .divider {
@@ -19,12 +31,17 @@
     align-self: stretch;
     background: $text-primary;
     opacity: 0.15;
-    margin: 0 2em;
+    margin: 0 0.5em;
     flex-shrink: 0;
+
+    @media (max-width: 768px) {
+        display: none;
+    }
 }
 
 .coursework {
     flex: 1;
+    min-width: 0;
 }
 
 .courseworkLabel {
